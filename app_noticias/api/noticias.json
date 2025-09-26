@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titulo": "Flutter 3.0 lançado",
+    "conteudo": "A nova versão do Flutter traz melhorias de desempenho e novos recursos.",
+    "autor": "Equipe Flutter"
+  },
+  {
+    "id": 2,
+    "titulo": "Dart ganha destaque",
+    "conteudo": "A linguagem Dart está sendo cada vez mais utilizada em projetos mobile.",
+    "autor": "Elisa Rachel"
+  },
+  {
+    "id": 3,
+    "titulo": "Novidades no Node.js",
+    "conteudo": "Node.js 20 traz atualizações importantes para desenvolvedores backend.",
+    "autor": "Equipe Node"
+  }
+]
